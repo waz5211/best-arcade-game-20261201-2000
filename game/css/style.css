@@ -1,0 +1,36 @@
+/* VOID HARVEST — page chrome. The game itself is drawn on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #05060f;
+  overflow: hidden;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+#stage {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+#game {
+  display: block;
+  max-width: 96vw;
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  border: 2px solid #2b3a6e;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(64, 120, 255, 0.35), 0 0 120px rgba(120, 60, 255, 0.18);
+  background: #070818;
+  cursor: crosshair;
+}
+#hint {
+  color: #8fa3d9;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  user-select: none;
+}
